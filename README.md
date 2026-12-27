@@ -1,136 +1,143 @@
-# NotebookLM RTL Fix
-
+<!-- Project identity -->
 <p align="center">
-  <strong>خوانایی بهتر متن فارسی و فارسی–انگلیسی در Google NotebookLM</strong><br>
-  <sub>Better Persian and mixed Persian–English readability in Google NotebookLM</sub>
+  <img src="assets/logo.svg" alt="NotebookLM RTL Fix logo" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://addons.mozilla.org/en-US/firefox/addon/notebooklm-rtl-fix-pro/"><img alt="Firefox Add-on" src="https://img.shields.io/badge/Firefox-Add--on-FF7139?logo=firefox-browser&logoColor=white"></a>
-  <img alt="Languages" src="https://img.shields.io/badge/زبان-Persian%20%7C%20English-2563EB">
-  <img alt="Browsers" src="https://img.shields.io/badge/Browsers-Firefox%20%7C%20Chrome%20%7C%20Edge-0A66C2">
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/notebooklm-rtl-fix-pro/"><img src="https://img.shields.io/badge/Firefox-Install-FF7139?logo=firefox-browser&logoColor=white&style=for-the-badge" alt="Install on Firefox"></a>
+  <a href="https://github.com/younesyg/notebooklm-rtl-fix/raw/refs/heads/main/NotebookLM-RTL-Fix-Chrome.zip"><img src="https://img.shields.io/badge/Chrome-Direct%20Download-4285F4?logo=googlechrome&logoColor=white&style=for-the-badge" alt="Download for Chrome"></a>
+  <a href="https://github.com/younesyg/notebooklm-rtl-fix/raw/refs/heads/main/NotebookLM-RTL-Fix-Edge.zip"><img src="https://img.shields.io/badge/Edge-Direct%20Download-0A66C2?logo=microsoftedge&logoColor=white&style=for-the-badge" alt="Download for Edge"></a>
 </p>
 
-> **نکته:** این پروژه مستقل است و وابستگی یا تأیید رسمی از طرف Google ندارد.  
-> **Note:** This is an independent community project and is not affiliated with or endorsed by Google.
+<p align="center">
+  <strong>Persian-first readability for Google NotebookLM</strong><br>
+  <sub>Better RTL direction and mixed Persian–English text in supported NotebookLM views.</sub>
+</p>
+
+<p align="center">
+  <a href="#فارسی">فارسی</a> · <a href="#english">English</a> · <a href="https://github.com/younesyg/notebooklm-rtl-fix/issues">Report a problem</a>
+</p>
 
 ---
 
+<div dir="rtl" align="right">
+
 ## 🇮🇷 فارسی
 
-**NotebookLM RTL Fix** افزونه‌ای برای بهبود نمایش متن‌های فارسی و ترکیبی فارسی–انگلیسی در Google NotebookLM است. تمرکز آن بر اصلاح جهت نوشتار راست‌به‌چپ و تراز متن در بخش‌های پشتیبانی‌شده است؛ بدون اینکه محتوای اصلی یا رفتارهای نامرتبط صفحه را بی‌دلیل تغییر دهد.
+**NotebookLM RTL Fix** یک افزونه سبک برای بهتر دیده‌شدن متن فارسی و متن‌های ترکیبی فارسی–انگلیسی در Google NotebookLM است. هدف پروژه این است که هنگام مطالعه، جهت نوشتار و تراز متن در بخش‌های پشتیبانی‌شده طبیعی‌تر و خواناتر باشد.
 
-### قابلیت‌ها
+### دریافت مستقیم افزونه
 
-- **فلش‌کارت‌ها (Flashcards):** بهبود جهت و تراز متن فارسی در روی کارت و پشت کارت.
-- **نقشه‌های ذهنی (Mind Maps):** بهبود جهت و خوانایی برچسب‌های فارسی و متن‌های ترکیبی.
-- **آزمون‌ها (Quiz):** بهبود جهت متن پرسش‌ها، گزینه‌ها و توضیحات پاسخ.
-- **گزارش‌ها (Reports):** بهبود خوانایی بخش‌های پشتیبانی‌شده‌ای که شامل متن فارسی هستند.
-- **متن ترکیبی:** مدیریت بهتر ترکیب فارسی با واژه‌های انگلیسی، اعداد و نشانه‌گذاری.
+<p align="center">
+  <a href="https://github.com/younesyg/notebooklm-rtl-fix/raw/refs/heads/main/NotebookLM-RTL-Fix-Chrome.zip"><strong>⬇️ دانلود مستقیم نسخه Google Chrome</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/younesyg/notebooklm-rtl-fix/raw/refs/heads/main/NotebookLM-RTL-Fix-Edge.zip"><strong>⬇️ دانلود مستقیم نسخه Microsoft Edge</strong></a>
+</p>
 
-ساختار NotebookLM ممکن است با به‌روزرسانی‌های Google تغییر کند؛ بنابراین ممکن است بعضی بخش‌ها یا متن‌های ترکیبی در همه شرایط کاملاً بی‌نقص نمایش داده نشوند.
+<p align="center">
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/notebooklm-rtl-fix-pro/"><strong>🦊 نصب نسخه Firefox از فروشگاه رسمی Mozilla</strong></a>
+</p>
 
-### دریافت نسخه‌ها
+| مرورگر | روش دریافت |
+|---|---|
+| Firefox | نصب از [فروشگاه رسمی Mozilla](https://addons.mozilla.org/en-US/firefox/addon/notebooklm-rtl-fix-pro/) |
+| Chrome | [دانلود مستقیم فایل ZIP](https://github.com/younesyg/notebooklm-rtl-fix/raw/refs/heads/main/NotebookLM-RTL-Fix-Chrome.zip) |
+| Edge | [دانلود مستقیم فایل ZIP](https://github.com/younesyg/notebooklm-rtl-fix/raw/refs/heads/main/NotebookLM-RTL-Fix-Edge.zip) |
 
-| مرورگر | فایل | دریافت |
-| --- | --- | --- |
-| Firefox | Official store page | [View on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/notebooklm-rtl-fix-pro/) |
-| Google Chrome | `.zip` | [Download Chrome package](./NotebookLM-RTL-Fix-Chrome.zip) |
-| Microsoft Edge | `.zip` | [Download Edge package](./NotebookLM-RTL-Fix-Edge.zip) |
+### چه چیزهایی بهتر می‌شوند؟
 
-**فایرفاکس:** برای مشاهده صفحه رسمی افزونه و نصب آن، روی لینک فروشگاه Mozilla کلیک کنید؛ نیازی به دریافت فایل XPI از این مخزن نیست.  
-**Chrome و Edge:** فایل‌های نسخه 1.6.0 از همین مخزن دانلود می‌شوند. برای فعال شدن لینک‌ها، بسته‌ها را با نام‌های بالا در صفحه اصلی مخزن بارگذاری کنید.
+- **فلش‌کارت‌ها:** جهت و تراز متن فارسی در روی کارت و پشت کارت.
+- **نقشه‌های ذهنی:** خوانایی برچسب‌های فارسی و متن‌های ترکیبی.
+- **آزمون‌ها:** جهت نمایش پرسش‌ها، گزینه‌ها و توضیحات پاسخ در بخش‌های پشتیبانی‌شده.
+- **گزارش‌ها:** خوانایی بهتر قسمت‌هایی از گزارش که متن فارسی دارند.
+- **متن دوزبانه:** نمایش منظم‌تر واژه‌های انگلیسی، اعداد و نشانه‌گذاری در کنار فارسی.
 
-### نصب در Firefox
+### نصب نسخه Chrome
 
-پیشنهاد می‌شود افزونه را از [صفحه رسمی آن در فروشگاه Firefox](https://addons.mozilla.org/en-US/firefox/addon/notebooklm-rtl-fix-pro/) نصب کنید. نصب فایل XPI دانلودشده نیز به امضای معتبر Mozilla و تنظیمات مرورگر وابسته است.
-
-### نصب در Google Chrome
-
-1. فایل ZIP را دانلود و در یک پوشه دائمی استخراج کنید.
-2. در نوار آدرس مرورگر وارد کنید: `chrome://extensions`
-3. گزینه **Developer mode** را فعال کنید.
-4. روی **Load unpacked** بزنید و پوشه‌ای را انتخاب کنید که فایل `manifest.json` مستقیماً داخل آن قرار دارد.
+1. فایل ZIP را از لینک دانلود مستقیم بالا دریافت و استخراج کنید.
+2. در نوار آدرس Chrome وارد کنید: `chrome://extensions`
+3. گزینه **Developer mode** را روشن کنید.
+4. روی **Load unpacked** بزنید و پوشه‌ای را انتخاب کنید که فایل `manifest.json` داخل آن است.
 5. صفحه NotebookLM را تازه‌سازی کنید.
 
-### نصب در Microsoft Edge
+### نصب نسخه Edge
 
-1. فایل ZIP را دانلود و در یک پوشه دائمی استخراج کنید.
-2. در نوار آدرس مرورگر وارد کنید: `edge://extensions`
-3. گزینه **Developer mode** را فعال کنید.
-4. روی **Load unpacked** بزنید و پوشه‌ای را انتخاب کنید که فایل `manifest.json` مستقیماً داخل آن قرار دارد.
+1. فایل ZIP را دریافت و استخراج کنید.
+2. در نوار آدرس Edge وارد کنید: `edge://extensions`
+3. گزینه **Developer mode** را روشن کنید.
+4. روی **Load unpacked** بزنید و پوشه حاوی `manifest.json` را انتخاب کنید.
 5. صفحه NotebookLM را تازه‌سازی کنید.
 
 پوشه استخراج‌شده را جابه‌جا یا حذف نکنید؛ مرورگر افزونه را از همان مسیر اجرا می‌کند.
 
-### گزارش خطا و پیشنهاد
+### نصب نسخه Firefox
 
-برای گزارش مشکل، از بخش [Issues](../../issues) استفاده کنید و نام مرورگر، نسخه افزونه و بخش آسیب‌دیده NotebookLM را بنویسید. لطفاً اطلاعات خصوصی یا محتوای شخصی NotebookLM را منتشر نکنید.
+برای Firefox از [صفحه رسمی افزونه در فروشگاه Mozilla](https://addons.mozilla.org/en-US/firefox/addon/notebooklm-rtl-fix-pro/) استفاده کنید. در این مخزن فایل XPI ارائه نمی‌شود.
+
+### گزارش مشکل یا پیشنهاد
+
+اگر بخشی درست نمایش داده نمی‌شود، در [Issues گیت‌هاب](https://github.com/younesyg/notebooklm-rtl-fix/issues) گزارش ثبت کنید و نام مرورگر، نسخه افزونه و بخش NotebookLM را بنویسید. لطفاً اطلاعات خصوصی یا محتوای شخصی NotebookLM را ارسال نکنید.
+
+### نکته
+
+ساختار صفحات NotebookLM ممکن است با به‌روزرسانی‌های Google تغییر کند؛ بنابراین ممکن است بعضی بخش‌ها یا متن‌های ترکیبی در همه شرایط کاملاً بی‌نقص نباشند.
+
+</div>
 
 ---
+
+<div dir="ltr" align="left">
 
 ## 🇬🇧 English
 
-**NotebookLM RTL Fix** is a browser extension project that improves the display of Persian and mixed Persian–English text in Google NotebookLM. It focuses on right-to-left text direction and alignment in supported areas while avoiding unnecessary changes to unrelated page content.
+**NotebookLM RTL Fix** is a lightweight browser extension project that makes Persian and mixed Persian–English text easier to read in supported Google NotebookLM views.
 
-### Features
+### Direct downloads
 
-- **Flashcards:** Improved RTL direction and alignment for Persian text on card fronts and backs.
-- **Mind Maps:** Improved direction and readability for Persian and mixed-language labels.
-- **Quiz:** Improved direction for questions, answer options, and answer explanations.
-- **Reports:** Improved readability in supported report sections containing Persian text.
-- **Mixed-script text:** More consistent handling of Persian alongside English words, numbers, and punctuation.
+- **[⬇️ Download for Google Chrome](https://github.com/younesyg/notebooklm-rtl-fix/raw/refs/heads/main/NotebookLM-RTL-Fix-Chrome.zip)**
+- **[⬇️ Download for Microsoft Edge](https://github.com/younesyg/notebooklm-rtl-fix/raw/refs/heads/main/NotebookLM-RTL-Fix-Edge.zip)**
+- **[🦊 Install for Firefox from Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/notebooklm-rtl-fix-pro/)**
 
-NotebookLM may change its page structure over time. Some generated sections or mixed-direction passages may still need refinement.
+### Supported improvements
 
-### Downloads
+- **Flashcards:** RTL direction and alignment on card fronts and backs.
+- **Mind Maps:** More readable Persian and mixed-language labels.
+- **Quiz:** Improved direction for supported questions, options, and explanations.
+- **Reports:** Better readability in supported report sections containing Persian.
+- **Mixed-script text:** More consistent handling of English words, numbers, and punctuation alongside Persian.
 
-| Browser | Package | Download |
-| --- | --- | --- |
-| Firefox | Official store page | [View on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/notebooklm-rtl-fix-pro/) |
-| Google Chrome | `.zip` | [Download Chrome package](./NotebookLM-RTL-Fix-Chrome.zip) |
-| Microsoft Edge | `.zip` | [Download Edge package](./NotebookLM-RTL-Fix-Edge.zip) |
+### Install on Chrome
 
-**Firefox:** Use the Mozilla Add-ons link above to view the official listing and install the extension. This repository does not provide an XPI file.  
-**Chrome and Edge:** Version 1.6.0 packages are downloaded from this repository. Upload them to the repository root using the exact filenames shown above to activate the links.
+1. Download the ZIP and extract it.
+2. Open `chrome://extensions`.
+3. Enable **Developer mode**.
+4. Click **Load unpacked** and select the extracted folder containing `manifest.json`.
+5. Refresh NotebookLM.
+
+### Install on Edge
+
+1. Download the ZIP and extract it.
+2. Open `edge://extensions`.
+3. Enable **Developer mode**.
+4. Click **Load unpacked** and select the extracted folder containing `manifest.json`.
+5. Refresh NotebookLM.
+
+Keep the extracted folder in place so the browser can continue loading the extension.
 
 ### Install on Firefox
 
-The recommended option is the [Firefox Add-ons listing](https://addons.mozilla.org/en-US/firefox/addon/notebooklm-rtl-fix-pro/). Installing a downloaded XPI depends on Mozilla signing and the browser's installation policy.
-
-### Install on Google Chrome
-
-1. Download and extract the ZIP to a permanent folder.
-2. Open `chrome://extensions`.
-3. Enable **Developer mode**.
-4. Select **Load unpacked** and choose the extracted folder containing `manifest.json`.
-5. Refresh NotebookLM.
-
-### Install on Microsoft Edge
-
-1. Download and extract the ZIP to a permanent folder.
-2. Open `edge://extensions`.
-3. Enable **Developer mode**.
-4. Select **Load unpacked** and choose the extracted folder containing `manifest.json`.
-5. Refresh NotebookLM.
-
-Keep the extracted folder in place; the browser loads the extension from that location.
+Use the [official Mozilla Add-ons listing](https://addons.mozilla.org/en-US/firefox/addon/notebooklm-rtl-fix-pro/). This repository does not distribute an XPI package.
 
 ### Bugs and feedback
 
-Please [open an issue](../../issues) and include your browser name/version, extension version, and the affected NotebookLM area. Do not share private NotebookLM content or personal information.
+[Open an issue](https://github.com/younesyg/notebooklm-rtl-fix/issues) and include your browser, extension version, and the affected NotebookLM area. Do not post private NotebookLM content.
+
+</div>
 
 ---
 
-## Compatibility and project status
-
-The Chromium packages use Manifest V3 and are intended for compatible Chromium-based browsers. ZIP integrity and required package files have been checked. Full live-browser testing of all NotebookLM views is not claimed; behavior should be verified in the target browser.
-
-## License
-
-No license has been declared for this repository yet. Until a license is added, do not assume that the source code or packaged files may be redistributed or modified under an open-source license.
-
 <p align="center">
-  ساخته‌شده برای تجربه‌ای خواناتر از مطالعه با فارسی در NotebookLM ❤️<br>
-  <sub>Made to make studying in Persian a little easier.</sub>
+  <sub>Independent community project · Not affiliated with or endorsed by Google.</sub><br>
+  <sub>Made to make studying in Persian a little easier. 💙</sub>
 </p>
+
