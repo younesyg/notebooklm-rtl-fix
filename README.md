@@ -34,11 +34,12 @@
 
 | مرورگر | فایل | دریافت |
 | --- | --- | --- |
-| Firefox | `.xpi` | [NotebookLM-RTL-Fix-Firefox.xpi](./NotebookLM-RTL-Fix-Firefox.xpi) |
-| Google Chrome | `.zip` | [NotebookLM-RTL-Fix-Chrome.zip](./NotebookLM-RTL-Fix-Chrome.zip) |
-| Microsoft Edge | `.zip` | [NotebookLM-RTL-Fix-Edge.zip](./NotebookLM-RTL-Fix-Edge.zip) |
+| Firefox | Official store page | [View on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/notebooklm-rtl-fix-pro/) |
+| Google Chrome | `.zip` | [Download Chrome package](./NotebookLM-RTL-Fix-Chrome.zip) |
+| Microsoft Edge | `.zip` | [Download Edge package](./NotebookLM-RTL-Fix-Edge.zip) |
 
-**توجه:** فایل‌های Chrome و Edge با نسخه 1.6.0 آماده شده‌اند. برای فعال شدن لینک‌های دانلود این مخزن، فایل‌ها باید با همین نام‌ها در صفحه اصلی Repository بارگذاری شوند.
+**فایرفاکس:** برای مشاهده صفحه رسمی افزونه و نصب آن، روی لینک فروشگاه Mozilla کلیک کنید؛ نیازی به دریافت فایل XPI از این مخزن نیست.  
+**Chrome و Edge:** فایل‌های نسخه 1.6.0 از همین مخزن دانلود می‌شوند. برای فعال شدن لینک‌ها، بسته‌ها را با نام‌های بالا در صفحه اصلی مخزن بارگذاری کنید.
 
 ### نصب در Firefox
 
@@ -86,11 +87,12 @@ NotebookLM may change its page structure over time. Some generated sections or m
 
 | Browser | Package | Download |
 | --- | --- | --- |
-| Firefox | `.xpi` | [NotebookLM-RTL-Fix-Firefox.xpi](./NotebookLM-RTL-Fix-Firefox.xpi) |
-| Google Chrome | `.zip` | [NotebookLM-RTL-Fix-Chrome.zip](./NotebookLM-RTL-Fix-Chrome.zip) |
-| Microsoft Edge | `.zip` | [NotebookLM-RTL-Fix-Edge.zip](./NotebookLM-RTL-Fix-Edge.zip) |
+| Firefox | Official store page | [View on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/notebooklm-rtl-fix-pro/) |
+| Google Chrome | `.zip` | [Download Chrome package](./NotebookLM-RTL-Fix-Chrome.zip) |
+| Microsoft Edge | `.zip` | [Download Edge package](./NotebookLM-RTL-Fix-Edge.zip) |
 
-**Note:** The Chrome and Edge packages currently provided are version 1.6.0. To enable the download links in this repository, upload the packages to the repository root using the exact filenames shown above.
+**Firefox:** Use the Mozilla Add-ons link above to view the official listing and install the extension. This repository does not provide an XPI file.  
+**Chrome and Edge:** Version 1.6.0 packages are downloaded from this repository. Upload them to the repository root using the exact filenames shown above to activate the links.
 
 ### Install on Firefox
 
