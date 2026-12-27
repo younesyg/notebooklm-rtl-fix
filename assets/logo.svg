@@ -1,9 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">NotebookLM RTL Fix</title><desc id="desc">Logo for NotebookLM RTL Fix, a Persian right-to-left readability browser extension.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071a3b"/><stop offset="1" stop-color="#155eef"/></linearGradient><linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#70e1f5"/><stop offset="1" stop-color="#8b9cff"/></linearGradient></defs>
-<rect width="1200" height="300" rx="34" fill="url(#bg)"/>
-<circle cx="1050" cy="38" r="180" fill="#fff" opacity=".045"/><circle cx="1100" cy="280" r="150" fill="#70e1f5" opacity=".08"/>
-<g transform="translate(70 52)"><rect width="196" height="196" rx="48" fill="#fff" opacity=".12" stroke="#b8d5ff" stroke-width="3"/><path d="M43 112c0-34 25-61 55-61s55 27 55 61M62 112c0-23 16-41 36-41s36 18 36 41M82 112c0-12 7-21 16-21s16 9 16 21" fill="none" stroke="url(#glow)" stroke-width="12" stroke-linecap="round"/><path d="M105 128h50" stroke="#fff" stroke-width="10" stroke-linecap="round"/><circle cx="159" cy="143" r="22" fill="#22c55e"/><path d="m148 143 8 8 15-18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
-<g fill="#fff" font-family="Arial, sans-serif"><text x="315" y="126" font-size="66" font-weight="700">NotebookLM RTL Fix</text><text x="318" y="181" font-size="29" fill="#dbeafe">Persian • Right-to-left • Mixed-script readability</text></g>
-<text x="1120" y="245" text-anchor="end" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">FIREFOX  •  CHROME  •  EDGE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">NotebookLM RTL Fix</title>
+<desc id="desc">NotebookLM RTL Fix project banner with the original app icon and a visual mind-map motif.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f9ff"/><stop offset="1" stop-color="#dcecff"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b65c9"/><stop offset="1" stop-color="#153a76"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="13" flood-color="#173d72" flood-opacity=".18"/></filter>
+</defs>
+<rect width="1200" height="340" rx="34" fill="url(#bg)"/>
+<circle cx="1090" cy="40" r="205" fill="#fff" opacity=".42"/>
+<circle cx="1120" cy="320" r="180" fill="#7db7f5" opacity=".15"/>
+<path d="M845 0 C900 90 910 190 840 340" fill="none" stroke="#8ab8eb" stroke-width="2" opacity=".5"/>
+<g opacity=".42" stroke="#6b9ed8" stroke-width="3" fill="none" stroke-linecap="round">
+ <path d="M925 80h80v45h70"/><path d="M1005 125v95h65"/><path d="M925 80v-35h-42"/>
+</g>
+<g fill="#4d83c4" opacity=".75"><circle cx="925" cy="80" r="8"/><circle cx="1075" cy="125" r="8"/><circle cx="1070" cy="220" r="8"/><circle cx="883" cy="45" r="7"/></g>
+<g filter="url(#shadow)"><rect x="62" y="70" width="200" height="200" rx="40" fill="#fff"/><image x="72" y="80" width="180" height="180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAADiUlEQVR4nO2dvW4UMRRGvYgmL5COIl3SoHQpIyFR5wmoeQlK3oQnSI2ElDJdRJUuBc+BQoNhNDu7a3uu7ev5zqnQCs2M5zu+/snszu7s/Oo1gCxvel8A9AUBxEEAcRBAHAQQBwHEQQBx3vY8+eXtXc/Tu+L54b7LeXctN4IIPJ1WQjQR4FDwL0+PtU89DBfXN4uf1xahqgBLwRP6aZZkqCVCFQHmwRN6OXMZrEUwF2AaPsHbMRXBUgLTZSDh12N6Py0n0yYVgODbYlkNVgvgOfxfP7+bHevd+49mx7LASoJVAngN3zL4OZ5EsJDAZA7gKXwlLO57sQCx93sLv2bvb3H8XOL9L50YFgngNXxV1kiQLQD7+b7Jzad4CKD3+6I0jywBKP2+KRkKeCBEnGQB6P1jkFsFqADiJAnAzH9MUnLLqgCU/zHIyYkhQBwEEOekAMz+xyR1NUAFEAcBxEEAcRBAHAQQBwHE2ZwAtR/a9PRQqAWbEwDy6Pr7ALWIvXTL3wuwYpMCRI6F9uXbj73Pvn76UPNyXMIQIA4CiIMA4iCAOAggDgKIgwDiuN0HWFqnj3xOr3sMVABx3FWAHj2/BbFd3ioBFUAcBBDH3RCwhLeymcoIwxkVQBwEEAcBxEEAcRBAHAQQBwHEQQBxEEAcBBAHAcRBAHEQQBwEEAcBxEEAcRBAHAQQBwHEQQBxujwUevynW37vffL5yP/v/dMto7elqQA1XroYj9n65m2lLQwB4jQTYEuvdN1SW6gA4iCAOAggDgKIgwDiIIA4CCAOAoiDAOIggDgIIA4CiIMA4iCAOAggDgKIgwDiIIA4zQTY0itdt9SWkwI8P9yHEEK4uL6pfjFgR8wr5neIpo+Fb+mVrltpS5cvhvT+Moclo7claw7AMDAGOTklCXBqHAGfpOTGMlCcZAFYDYxB6uw/QgUQJ0sAqoBvcnt/CCsqABL4ojSPbAFYEfgmN5+iCsBQ4IuS0h8pHgKQwAdrwg/BaBWABH2wuO+rBJhahwRtmd7vNfOy1RUACdpjFX4IIezOzq9e115Q5PL27t+/X54erQ4Lf7EMPmK6E0g1qEeN8EMwrgCRaSUIgWqwhnlHst6HqSJAZC5CCMiQwlL1rLUBV1WAyJIIISDDlENDZu2d1yYCRA6JAPu02nJvKsAchPhPr7+xdBUA+sMDIeIggDgIIA4CiIMA4iCAOH8AlVIfqKnxEUoAAAAASUVORK5CYII="/></g>
+<g font-family="Arial, sans-serif">
+ <text x="310" y="145" font-size="66" font-weight="700" fill="#102b50">NotebookLM RTL Fix</text>
+ <text x="314" y="196" font-size="28" fill="#315d91">Persian-first · Right-to-left · Mixed-script readability</text>
+ <rect x="312" y="228" width="450" height="48" rx="24" fill="url(#accent)"/>
+ <text x="537" y="260" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">A clearer NotebookLM experience</text>
+</g>
 </svg>
