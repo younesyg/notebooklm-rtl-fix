@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">NotebookLM RTL Fix</title><desc id="desc">Logo for NotebookLM RTL Fix, a Persian right-to-left readability browser extension.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071a3b"/><stop offset="1" stop-color="#155eef"/></linearGradient><linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#70e1f5"/><stop offset="1" stop-color="#8b9cff"/></linearGradient></defs>
+<rect width="1200" height="300" rx="34" fill="url(#bg)"/>
+<circle cx="1050" cy="38" r="180" fill="#fff" opacity=".045"/><circle cx="1100" cy="280" r="150" fill="#70e1f5" opacity=".08"/>
+<g transform="translate(70 52)"><rect width="196" height="196" rx="48" fill="#fff" opacity=".12" stroke="#b8d5ff" stroke-width="3"/><path d="M43 112c0-34 25-61 55-61s55 27 55 61M62 112c0-23 16-41 36-41s36 18 36 41M82 112c0-12 7-21 16-21s16 9 16 21" fill="none" stroke="url(#glow)" stroke-width="12" stroke-linecap="round"/><path d="M105 128h50" stroke="#fff" stroke-width="10" stroke-linecap="round"/><circle cx="159" cy="143" r="22" fill="#22c55e"/><path d="m148 143 8 8 15-18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g fill="#fff" font-family="Arial, sans-serif"><text x="315" y="126" font-size="66" font-weight="700">NotebookLM RTL Fix</text><text x="318" y="181" font-size="29" fill="#dbeafe">Persian • Right-to-left • Mixed-script readability</text></g>
+<text x="1120" y="245" text-anchor="end" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">FIREFOX  •  CHROME  •  EDGE</text>
+</svg>
