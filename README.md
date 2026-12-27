@@ -1,6 +1,11 @@
 <!-- Project identity -->
 <p align="center">
-  <img src="assets/logo.svg" alt="NotebookLM RTL Fix logo" width="100%" />
+  <img src="assets/icon128.png" alt="NotebookLM RTL Fix original app icon" width="112" height="112" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/younesyg/notebooklm-rtl-fix"><img src="https://img.shields.io/github/stars/younesyg/notebooklm-rtl-fix?style=social" alt="Star this repository"></a>
+  <a href="https://github.com/younesyg/notebooklm-rtl-fix/issues"><img src="https://img.shields.io/github/issues/younesyg/notebooklm-rtl-fix?color=blue" alt="Open issues"></a>
 </p>
 
 <p align="center">
